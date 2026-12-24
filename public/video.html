@@ -5,23 +5,41 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tutorial - Como gerar token | Streamily</title>
 <style>
-body{margin:0;background:#000;color:#fff;font-family:Arial;text-align:center}
-h2{padding:20px 10px 5px}
-p{color:#aaa;padding:0 15px}
-video{width:100%;max-width:800px;aspect-ratio:16/9;background:#111}
-.btn{display:inline-block;margin:20px;padding:12px 25px;background:#64B5F6;color:#000;border-radius:30px;text-decoration:none;font-weight:bold}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#fff;font-family:Arial;overflow:hidden}
+video{
+  display:block;
+  margin:0 auto;
+  width:100vw;
+  height:100dvh;
+  max-width:calc(100dvh * 9 / 16);
+  object-fit:contain;
+  background:#000;
+}
+.voltar{
+  position:fixed;
+  top:15px;
+  left:15px;
+  z-index:10;
+  padding:10px 18px;
+  background:rgba(0,0,0,.6);
+  color:#fff;
+  border:1px solid rgba(255,255,255,.4);
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:14px;
+}
 </style>
 </head>
 <body>
-<h2>Como gerar o token</h2>
-<p>Assiste até ao fim e faz igual no teu telemóvel</p>
 
-<video controls playsinline poster="/images/capa.jpg">
+<a class="voltar" href="/">← Voltar</a>
+
+<video controls playsinline autoplay muted>
   <source src="/videos/tutorial-token.mp4" type="video/mp4">
   O teu navegador não suporta vídeo.
 </video>
 
-<br>
-<a class="btn" href="/">Voltar ao início</a>
 </body>
 </html>
