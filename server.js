@@ -51,6 +51,10 @@ app.get('/redirect', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'redirect.html'));
 });
 
+app.get('/video', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'video.html'));
+});
+
 app.get('/download', async (req, res) => {
   try {
     const stats = (await readStore('stats')) || { views: 0, downloads: 0 };
